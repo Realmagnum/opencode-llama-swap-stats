@@ -31,12 +31,21 @@ Live llama-swap gateway monitoring in the OpenCode Desktop session header: real-
 ## Установка / Install
 
 ```sh
-cd /Users/rm/Documents/!Projects/opencode-llama-swap-stats
+git clone https://github.com/Realmagnum/opencode-llama-swap-stats.git ~/.config/opencode/plugins/llama-swap-stats
+cd ~/.config/opencode/plugins/llama-swap-stats
 npm install
 npm run build
 ```
 
-Путь к проекту уже есть в `plugins` в `~/.config/opencode/opencode.json`; после переиздания перезапустите OpenCode Desktop.
+После discovery локального плагина добавьте его путь в `plugins` в `~/.config/opencode/opencode.jsonc`:
+
+```jsonc
+{
+  "plugins": ["./.config/opencode/plugins/llama-swap-stats"]
+}
+```
+
+или положите пакет в `~/.config/opencode/plugins/` — OpenCode Desktop V2 discover'ит его автоматически. После изменения конфигурации выполните `/reload`.
 
 ## Команды
 
